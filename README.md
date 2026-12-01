@@ -5,20 +5,20 @@ A procedural level generation project for 2D roguelike games using a **Condition
 ## Project Structure
 
 ```text
-cvae-rule-loss/
+cvae_rule_loss/
 ├── config.py                  # Centralized paths, tile mappings, and hyperparameters
 ├── main.py                    # CLI entry point for data prep, training, and generation
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # Project documentation
 ├── notebooks/
-│   └── colab-runner.ipynb     # Lightweight Google Colab launcher
+│   └── colab_runner.ipynb     # Lightweight Google Colab launcher
 ├── src/
 │   ├── data/                  # Level slicing, deduplication, selection, augmentation, encoding
 │   ├── models/                # Encoder/Decoder layers, rule loss, Base & Rule CVAE models
 │   └── generation/            # Single room & full BFS-based dungeon graph generators
 ├── data/
 │   └── raw/                   # Input ASCII level maps (e.g., tloz1_1.txt)
-└── saved-models/              # Trained .keras model checkpoints
+└── saved_models/              # Trained .keras model checkpoints
 ```
 
 ## Tile Vocabulary
@@ -66,14 +66,14 @@ python main.py --step gen_room --mode rules --doors 1 1 0 1
 python main.py --step gen_level --mode rules
 ```
 ## Running in Google Colab
-1. Upload the cvae-rule-loss/ folder to your Google Drive.
-2. Open notebooks/colab-runner.ipynb in Google Colab and run the three setup cells:
+1. Upload the cvae_rule_loss/ folder to your Google Drive.
+2. Open notebooks/colab_runner.ipynb in Google Colab and run the three setup cells:
 
 ``` Python
 from google.colab import drive
 drive.mount('/content/drive')
 
-%cd /content/drive/MyDrive/cvae-rule-loss
+%cd /content/drive/MyDrive/cvae_rule_loss
 !pip install -q -r requirements.txt
 ```
 
