@@ -11,14 +11,14 @@ cvae-rule-loss/
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # Project documentation
 ├── notebooks/
-│   └── colab_runner.ipynb     # Lightweight Google Colab launcher
+│   └── colab-runner.ipynb     # Lightweight Google Colab launcher
 ├── src/
 │   ├── data/                  # Level slicing, deduplication, selection, augmentation, encoding
 │   ├── models/                # Encoder/Decoder layers, rule loss, Base & Rule CVAE models
 │   └── generation/            # Single room & full BFS-based dungeon graph generators
 ├── data/
 │   └── raw/                   # Input ASCII level maps (e.g., tloz1_1.txt)
-└── saved_models/              # Trained .keras model checkpoints
+└── saved-models/              # Trained .keras model checkpoints
 ```
 
 ## Tile Vocabulary
@@ -67,13 +67,13 @@ python main.py --step gen_level --mode rules
 ```
 ## Running in Google Colab
 1. Upload the cvae-rule-loss/ folder to your Google Drive.
-2. Open notebooks/colab_runner.ipynb in Google Colab and run the three setup cells:
+2. Open notebooks/colab-runner.ipynb in Google Colab and run the three setup cells:
 
 ``` Python
 from google.colab import drive
 drive.mount('/content/drive')
 
-%cd /content/drive/MyDrive/cvae-rule
+%cd /content/drive/MyDrive/cvae-rule-loss
 !pip install -q -r requirements.txt
 ```
 
