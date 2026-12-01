@@ -67,7 +67,7 @@ python main.py --step gen_level --mode rules
 ```
 ## Running in Google Colab
 1. Upload the cvae_rule_loss/ folder to your Google Drive.
-2. Open notebooks/colab_runner.ipynb in Google Colab and run the three setup cells:
+2. Open notebooks/colab_runner.ipynb in Google Colab (Runtime environment T4) and run the three setup cells:
 
 ``` Python
 from google.colab import drive
